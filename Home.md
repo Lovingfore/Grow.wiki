@@ -1,1 +1,1 @@
-https://github.com/lutris/wine/releases/download/lutris-5.21/wine-lutris-5.21-x86_64.tar.xz
+https://dl.winehq.org/wine/wine-mono/5.1.1/wine-mono-5.1.1-x86.tar.xz
