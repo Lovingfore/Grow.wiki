@@ -1,1 +1,1 @@
-https://dl.winehq.org/wine/wine-mono/5.1.1/wine-mono-5.1.1-x86.tar.xz
+https://github.com/zenghongtu/PPet/archive/v1.2.1.tar.gz
