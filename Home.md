@@ -1,1 +1,1 @@
-https://github.com/zenghongtu/PPet/archive/v1.2.1.tar.gz
+https://launchpad.net/sikuli/sikulix/2.0.4/+download/sikulixide-2.0.4.jar
