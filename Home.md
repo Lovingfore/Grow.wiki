@@ -1,1 +1,1 @@
-https://launchpad.net/sikuli/sikulix/2.0.4/+download/sikulixide-2.0.4.jar
+https://github.com/GitSquared/edex-ui/releases/download/v2.2.5/eDEX-UI-Linux-x86_64.AppImage
