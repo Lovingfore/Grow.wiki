@@ -1,1 +1,1 @@
-https://video-hw.xvideos-cdn.com/videos/mp4/7/3/2/xvideos.com_732641b4f3c2ce88c7bb852d696f67b8.mp4?e=1612298714&h=547d9b7ac5bf6dd0107461d012b2b983&download=1
+http://d1.music.126.net/dmusic/netease-cloud-music_1.2.1_amd64_ubuntu_20190428.deb
