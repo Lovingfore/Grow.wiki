@@ -1,1 +1,1 @@
-http://d1.music.126.net/dmusic/netease-cloud-music_1.2.1_amd64_ubuntu_20190428.deb
+https://mirror2.internetdownloadmanager.com/idman638build18.exe?b=1&filename=idman638build18.exe
