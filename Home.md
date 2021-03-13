@@ -1,1 +1,1 @@
-https://udomain.dl.sourceforge.net/project/mingw-w64/Toolchains%20targetting%20Win64/Personal%20Builds/mingw-builds/8.1.0/threads-posix/sjlj/x86_64-8.1.0-release-posix-sjlj-rt_v6-rev0.7z
+magnet:?xt=urn:btih:02FC4A1EB52764DBFB1905090EA887F9085391EB&x._t-v1=345784870368189343
