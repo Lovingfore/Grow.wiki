@@ -1,1 +1,1 @@
-magnet:?xt=urn:btih:02FC4A1EB52764DBFB1905090EA887F9085391EB&x._t-v1=345784870368189343
+https://github.com/liupan1890/aliyunpan/releases/download/v2.9.24/Win.v2.9.24.7z
