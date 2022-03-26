@@ -1,1 +1,1 @@
-https://github.com/liupan1890/aliyunpan/releases/download/v2.9.24/Win.v2.9.24.7z
+https://download.oracle.com/java/18/latest/jdk-18_windows-x64_bin.zip
