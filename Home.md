@@ -1,1 +1,1 @@
-https://download.oracle.com/java/18/latest/jdk-18_windows-x64_bin.zip
+https://github.com/tensorflow/tensorflow/archive/refs/heads/master.zip
