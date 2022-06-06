@@ -1,1 +1,1 @@
-https://github.com/v2ray/v2ray-core/archive/refs/tags/v4.31.0.zip
+https://github.com/WhaleFell/SMSBoom/releases/download/test/smsboom_pyinstall.exe
