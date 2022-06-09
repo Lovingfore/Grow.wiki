@@ -1,1 +1,1 @@
-https://github.com/2dust/v2rayN/releases/download/5.23/v2rayN.zip
+https://github.com/2dust/v2rayN/releases/download/5.23/v2rayN-Core.zip
