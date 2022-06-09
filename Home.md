@@ -1,1 +1,1 @@
-https://github.com/WhaleFell/SMSBoom/releases/download/test/smsboom_pyinstall.exe
+https://github.com/2dust/v2rayN/releases/download/5.23/v2rayN.zip
