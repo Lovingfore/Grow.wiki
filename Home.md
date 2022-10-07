@@ -1,1 +1,1 @@
-https://github.com/OpenEthan/SMSBoom/releases/download/main/smsboom.exe
+https://github.com/git-for-windows/git/releases/download/v2.38.0.windows.1/Git-2.38.0-64-bit.exe
