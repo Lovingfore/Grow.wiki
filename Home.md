@@ -1,1 +1,1 @@
-https://github.com/Kr328/ClashForAndroid/releases/download/v2.5.11/cfa-2.5.11-premium-x86_64-release.apk
+https://d29.rosefile.net/d/MDAwMDAwMDAwMJOAeZ280K3dgMt7qrGFgaaynIqtjYd2nJOedWt_mH-UfnyjmbHTrtKNzn9nspuKnb6fimyNd31jk3t6o4vQh9aVpaTbrdO6mpaonq2-h3Fgxolqo4OHeWSHrnlsgbqP2X2ihaE/xinxin840.zip
