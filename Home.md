@@ -1,1 +1,1 @@
-https://d29.rosefile.net/d/MDAwMDAwMDAwMJOAeZ280K3dgMt7qrGFgaaynIqtjYd2nJOedWt_mH-UfnyjmbHTrtKNzn9nspuKnb6fimyNd31jk3t6o4vQh9aVpaTbrdO6mpaonq2-h3Fgxolqo4OHeWSHrnlsgbqP2X2ihaE/xinxin840.zip
+https://github.com/DoooReyn/WxReader/releases/download/v2.0.2/WxReader_v2.0.2_Portable.zip
